@@ -1,0 +1,424 @@
+/********** Template CSS **********/
+:root {
+    --primary: #3CB815;
+    --secondary: #F65005;
+    --light: #F7F8FC;
+    --dark: #111111;
+}
+
+
+/*** Section Header ***/
+.section-header {
+    position: relative;
+    padding-top: 25px;
+}
+
+.section-header::before {
+    position: absolute;
+    content: "";
+    width: 60px;
+    height: 2px;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--primary);
+}
+
+.section-header::after {
+    position: absolute;
+    content: "";
+    width: 90px;
+    height: 2px;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--secondary);
+}
+
+.contenedor-about {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 60px;
+}
+
+.contenedor-imagen-y-texto {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    max-width: 1100px;
+    width: 100%;
+}
+
+.contenedor-imagen-about img {
+    width: 350px;
+    height: 320px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.contenedor-texto-sobre-about {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.contenedor-texto-sobre-about p {
+    font-size: 19px;
+    text-align: justify;
+}
+
+.contenedor-texto-sobre-about a {
+    align-self: flex-start;
+    padding: 12px 28px;
+    font-size: 16px;
+    border-radius: 6px;
+}
+
+/* ===== Tablets y pantallas medianas ===== */
+@media (max-width: 992px) {
+
+    .contenedor-about {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .contenedor-about .contenedor-imagen-y-texto {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contenedor-about .contenedor-imagen-y-texto .contenedor-imagen-about img {
+        width: 70%;
+        max-width: 350px;
+    }
+
+    .contenedor-about .contenedor-imagen-y-texto .contenedor-texto-sobre-about {
+        width: 100%;
+        align-items: center;
+    }
+
+}
+
+
+/* ===== Celulares ===== */
+@media (max-width: 576px) {
+
+    .titulo {
+        font-size: 28px;
+    }
+
+    .contenedor-about .contenedor-imagen-y-texto .contenedor-imagen-about img {
+        width: 85%;
+    }
+
+    .contenedor-about {
+        gap: 25px;
+        padding: 30px 15px;
+    }
+
+}
+
+/*
+<!-- Nos Caracteríz Start -->
+*/
+.caracteriza {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    background: #F7F8FC;
+    padding-top: 30px;
+}
+
+.caracteriza .section-opciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding-left: 30px;
+}
+
+.caracteriza .section-opciones .contenedor-opcion {
+    flex: 0 0 calc(33.33% - 30px);
+    padding: 20px;
+    padding-bottom: 30px;
+}
+
+.caracteriza .section-opciones .contenedor-opcion .opcion {
+    background: white;
+    padding-bottom: 20px;
+    padding-top: 30px;
+}
+
+.caracteriza .section-opciones .contenedor-opcion .opcion .btn {
+    display: inline-block;
+    padding: 12px 28px;
+    border: 2px solid var(--primary);
+    border-radius: 40px;
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 50;
+    font-size: 16px;
+    transition: all 0.25s ease;
+}
+
+@media (max-width: 768px) {
+    .btn-outline {
+        display: block;
+        width: fit-content;
+        margin: 20px auto;
+        font-size: 15px;
+        padding: 10px 22px;
+    }
+
+    .caracteriza .section-opciones {
+        flex-direction: column;
+    }
+
+    .caracteriza .section-opciones .contenedor-opcion {
+        padding: 0;
+        padding-right: 20px;
+    }
+}
+
+/*
+<!-- Nos Caracteríz End -->
+
+<!-- Productos Start -->
+*/
+.contenedor-all {
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.contenedor-titulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 600px;
+}
+
+.section-header-productos {
+    max-width: 600px;
+    padding-bottom: 30px;
+}
+
+.contenedor-all .contenedor-titulo .opciones {
+    margin-top: 10px;
+}
+
+.opciones-list {
+    list-style: none;
+    display: flex;
+    gap: 12px;
+    margin: 0;
+    padding-top: 20px;
+    padding-right: 30px;
+}
+
+.boton {
+    text-decoration: none;
+    padding: 8px 18px;
+    border: 2px solid #3aaa35;
+    color: #3aaa35;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background: #3aaa35;
+    color: white;
+}
+
+.boton.activo {
+    background: #3aaa35;
+    color: white;
+}
+
+.contenedor-productos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.contenedor-productos .contenedor-producto {
+    flex: 0 0 calc(33.33% - 30px);
+    border: 2px solid #eee;
+    transition: transform 0.3s;
+}
+
+.contenedor-productos .contenedor-producto:hover {
+    transform: translateY(-5px);
+}
+
+.contenedor-productos .contenedor-producto .producto {
+    width: 100%;
+}
+
+.contenedor-productos .contenedor-producto .producto .contenedor-imagen .imagen {
+    width: 100%;
+    object-fit: cover;
+}
+
+.contenedor-productos .contenedor-producto .producto .info-producto {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.contenedor-productos .contenedor-producto .producto .info-producto .nombre {
+    color: #111111;
+}
+
+.contenedor-productos .contenedor-producto .producto .info-producto .precio {
+    color: #3aaa35;
+    padding-bottom: 20px;
+}
+
+.contenedor-productos .contenedor-producto .producto .info-ademas {
+    display: flex;
+    border-top: 1px solid #eee;
+}
+
+.contenedor-productos .contenedor-producto .producto .info-ademas .small {
+    flex: 1;
+    text-align: center;
+}
+
+.contenedor-productos .contenedor-producto .producto .info-ademas .small .ademas {
+    display: block;
+    padding: 12px 0;
+    font-size: 14px;
+    color: #666;
+    text-decoration: none;
+    border-right: 1px solid #eee;
+}
+
+.contenedor-productos .contenedor-producto .producto .info-ademas .small .ademas:hover {
+    background: #F65005;
+    color: green;
+}
+
+@media (max-width: 768px) {
+
+    .contenedor-titulo {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .opciones-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 0;
+    }
+
+    .opciones {
+        width: 100%;
+        display: flex;
+        justify-content: flex-start;
+    }
+
+    .contenedor-all .contenedor-productos {
+        flex-direction: column;
+        padding-top: 30px;
+    }
+
+    .contenedor-all .contenedor-titulo .opciones .opciones-list .item .boton {
+        flex-direction: column;
+    } 
+}
+
+/*
+<!-- Visita nuestras fincas Start -->
+*/
+.container-principal {
+    padding: 30px 0;
+    margin: 0;
+}
+
+.container-principal .container-info {
+
+   display: flex;
+   align-items: center;
+   justify-content: center; 
+   gap: 80px;                
+   background-color: var(--primary);
+   width: 100%;
+   min-height: 400px;
+   padding: 40px;
+}
+
+.container-principal .container-info .container-descripcion {
+    align-content: center;
+    padding-left: 30px;
+    flex: 0 0 calc(50%);
+}
+
+.container-principal .container-info .title,
+.container-principal .container-info .text {
+    color: var(--light);
+}
+
+.container-principal .container-info h1 {
+    font-weight: bold;
+    padding-bottom: 10px;
+}
+
+.container-principal .container-info .contenedor-boton {
+
+    display: flex;
+   justify-content: center;
+   margin-top: 40px;
+    
+}
+
+.container-principal .container-info .contenedor-boton a {
+    display: inline-block;
+   padding: 16px 40px;
+   border-radius: 40px;
+   color: var(--light);
+   background: var(--secondary);
+   text-decoration: none;
+   font-size: 16px;
+   transition: transform 0.3s ease;
+}
+
+.container-principal .container-info .contenedor-boton a:hover {
+    transform: translateY(-5px);
+}
+
+@media (max-width: 768px) {
+
+    .container-principal .container-info {
+      flex-direction: column;
+      text-align: center;
+      gap: 25px;
+      padding: 60px 20px;
+   }
+
+   .container-descripcion {
+      max-width: 100%;
+   }
+
+    .container-principal .contenedor-boton .btn {
+        width: 70%;
+    }
+}
+
+/*
+<!-- Visita nuestras fincas End -->
+*/
